@@ -1,0 +1,4 @@
+gradio
+gradio[mcp]
+openai 
+matplotlib
