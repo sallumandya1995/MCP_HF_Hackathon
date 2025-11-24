@@ -1,4 +1,3 @@
-gradio
-gradio[mcp]
-openai 
 matplotlib
+gradio
+openai
